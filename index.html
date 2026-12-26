@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ढोल बाजे रे — Bhojpuri Dance Song</title>
+<meta name="description" content="ढोल बाजे रे — naya Bhojpuri dance number. Suno, share karo, nacho!">
+<meta property="og:title" content="ढोल बाजे रे — Bhojpuri Dance Song">
+<meta property="og:description" content="Naya Bhojpuri dance number — suno aur share karo!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12030f;
+    --plum:#2a0720;
+    --saffron:#ffb020;
+    --marigold:#ff7a18;
+    --magenta:#ff2e7e;
+    --cream:#fff6e6;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:Poppins,system-ui,sans-serif;
+    background:
+      radial-gradient(1100px 700px at 15% -10%, #52132f 0%, transparent 60%),
+      radial-gradient(900px 600px at 95% 10%, #3a0b3d 0%, transparent 55%),
+      linear-gradient(180deg,#1a0516 0%, #12030f 60%, #1c0616 100%);
+    color:var(--cream);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed; inset:-20%;
+    background-image:radial-gradient(rgba(255,176,32,.10) 1px, transparent 1px);
+    background-size:26px 26px;
+    pointer-events:none;
+    animation:drift 26s linear infinite;
+    z-index:0;
+  }
+  @keyframes drift{to{transform:translate(26px,26px)}}
+  .wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:38px 20px 70px}
+
+  .eyebrow{
+    display:inline-flex;gap:8px;align-items:center;
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--saffron);border:1px solid rgba(255,176,32,.35);
+    padding:7px 13px;border-radius:999px;background:rgba(255,176,32,.07);
+  }
+  h1{
+    font-family:'Tiro Devanagari Hindi',serif;
+    font-size:clamp(46px,11vw,104px);
+    line-height:.95;margin:18px 0 6px;
+    background:linear-gradient(180deg,#fff3d2 10%,var(--saffron) 55%,var(--marigold) 95%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 0 60px rgba(255,122,24,.25);
+  }
+  .sub{color:#e6cfc9;opacity:.8;font-size:clamp(13px,3.4vw,16px);margin:0 0 30px;letter-spacing:.02em}
+  .sub b{color:var(--saffron);font-weight:600}
+
+  .player{
+    display:grid;grid-template-columns:170px 1fr;gap:22px;
+    background:linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02));
+    border:1px solid rgba(255,255,255,.10);
+    border-radius:22px;padding:20px;
+    box-shadow:0 30px 70px -30px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.07);
+    backdrop-filter:blur(6px);
+  }
+  @media(max-width:640px){.player{grid-template-columns:1fr;gap:16px}}
+  .art{
+    position:relative;aspect-ratio:1/1;border-radius:16px;overflow:hidden;
+    background:
+      radial-gradient(circle at 50% 42%, #ffd075 0%, #ff9a1f 24%, #f24b1f 46%, #8d1140 66%, #2a0720 88%);
+    display:grid;place-items:center;
+    box-shadow:0 18px 40px -18px rgba(255,122,24,.7), inset 0 0 0 1px rgba(255,255,255,.15);
+  }
+  .art::before{
+    content:"";position:absolute;inset:-30%;
+    background:repeating-conic-gradient(from 0deg, rgba(0,0,0,.16) 0 8deg, transparent 8deg 16deg);
+    animation:spin 22s linear infinite;
+    opacity:.55;
+  }
+  .art::after{
+    content:"";position:absolute;width:46%;aspect-ratio:1;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, #fff6e6, #ffcf87 40%, #e0701c 78%, #6b0f2f);
+    box-shadow:inset 0 0 0 6px rgba(0,0,0,.22), 0 0 30px rgba(0,0,0,.5);
+  }
+  .art span{position:relative;z-index:2;font-family:'Tiro Devanagari Hindi',serif;font-size:30px;color:#3a0715;text-shadow:0 1px 0 rgba(255,255,255,.5);margin-top:66%}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .info h2{
+    font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(24px,5vw,32px);margin:0 0 2px;
+  }
+  .info .meta{font-size:13px;color:#e2bdb4;opacity:.75;margin:0 0 16px}
+  .controls{display:flex;align-items:center;gap:14px;margin:0 0 12px}
+  .play{
+    width:60px;height:60px;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(160deg,var(--saffron),var(--marigold) 60%,var(--magenta));
+    color:#2a0700;display:grid;place-items:center;font-size:22px;
+    box-shadow:0 14px 34px -10px rgba(255,122,24,.9), inset 0 -2px 0 rgba(0,0,0,.25);
+    transition:transform .15s ease, filter .15s ease;flex:none;
+  }
+  .play:hover{transform:translateY(-2px) scale(1.03);filter:brightness(1.06)}
+  .play:active{transform:scale(.96)}
+  .grow{flex:1;min-width:0}
+  #wave{width:100%;height:64px;display:block;cursor:pointer;touch-action:none}
+  .times{display:flex;justify-content:space-between;font-size:12px;color:#dcbdb4;opacity:.7;font-variant-numeric:tabular-nums}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .btn{
+    font:inherit;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer;
+    padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.16);
+    color:var(--cream);background:rgba(255,255,255,.06);transition:.15s;
+  }
+  .btn:hover{background:rgba(255,255,255,.13);transform:translateY(-1px)}
+  .btn.wa{background:linear-gradient(160deg,#25d366,#128c7e);border:none;color:#04281a}
+
+  section.lyrics{margin-top:46px}
+  h3{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--saffron);margin:0 0 14px;font-weight:600}
+  .blocks{display:grid;gap:16px}
+  .block{
+    border-left:3px solid rgba(255,176,32,.5);
+    padding:6px 0 6px 16px;
+    font-family:'Tiro Devanagari Hindi',serif;
+    font-size:clamp(17px,4.2vw,20px);line-height:1.65;color:#ffeede;
+  }
+  .block .tag{display:block;font-family:Poppins,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#c98f7f;margin-bottom:4px}
+  .block .roman{display:block;font-family:Poppins,sans-serif;font-size:12px;line-height:1.6;color:#c9a49b;opacity:.75;margin-top:8px}
+  .hook{background:linear-gradient(90deg,rgba(255,122,24,.16),transparent);border-left-color:var(--marigold)}
+  footer{margin-top:54px;font-size:12px;color:#a98b86;opacity:.75;line-height:1.7;border-top:1px solid rgba(255,255,255,.08);padding-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="eyebrow">● New Release · Dance</span>
+  <h1>ढोल बाजे रे</h1>
+  <p class="sub">Naya Bhojpuri dance number — <b>142 BPM</b> dholak groove. Volume badhao, kamariya ghumao.</p>
+
+  <div class="player">
+    <div class="art"><span>ढोल</span></div>
+    <div class="info">
+      <h2>Dhol Baaje Re</h2>
+      <p class="meta">Bhojpuri Dance · 2026 · 1:41</p>
+      <div class="controls">
+        <button class="play" id="play" aria-label="play">▶</button>
+        <div class="grow">
+          <canvas id="wave"></canvas>
+          <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <a class="btn wa" id="wa" target="_blank" rel="noopener">WhatsApp par bhejo</a>
+        <a class="btn" href="dhol-baaje-re.mp3" download>MP3 download</a>
+        <button class="btn" id="copy">Link copy</button>
+        <button class="btn" id="share">Share</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="lyrics">
+    <h3>Lyrics</h3>
+    <div class="blocks">
+      <div class="block hook"><span class="tag">Hook</span>
+        ढोल बाजे रे, ढोल बाजे!<br>हो, ढोल बाजे रे, ढोल बाजे!<br>कमरिया मोरे नाचे रे, ढोल बाजे!
+        <span class="roman">dhol baaje re, dhol baaje / ho, dhol baaje re, dhol baaje / kamariya more naache re, dhol baaje</span>
+      </div>
+      <div class="block"><span class="tag">Verse 1</span>
+        गाँव के गलिया में आज उजाला भइल,<br>सब अपना-अपना संगे आवे भइल।<br>लाइट जरल आ साउंड बजल,<br>पूरा मोहल्ला नाचे भइल।
+        <span class="roman">gaon ke galiya mein aaj ujaala bhail / sab apna-apna sange aave bhail / light jaral aa sound bajal / pura mohalla naache bhail</span>
+      </div>
+      <div class="block"><span class="tag">Verse 2</span>
+        अपना पुरवा के नाम ऊँच करी,<br>हाथ उठा के सब संगे नाची।<br>बोलो जोर से, एक बेर फेरु,<br>मोरे संगे नाचे सारा शहर!
+        <span class="roman">apna purwa ke naam oonch kari / haath utha ke sab sange naachi / bolo zor se, ek ber pheru / more sange naache saara shahar</span>
+      </div>
+      <div class="block hook"><span class="tag">Drop chant</span>
+        हो जोर से बजा! बजा! बजा!<br>नाच ले! नाच ले! नाच ले!
+        <span class="roman">ho zor se baja! baja! baja! / naach le! naach le! naach le!</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Music: dholak, bass, harmonium pad aur flute lead — code se banaya gaya (Python synth).<br>
+    Vocal: AI TTS (Hindi male voice). Har awaaz aur dhol step-by-step synthesize hua hai.
+  </footer>
+</div>
+
+<audio id="audio" src="dhol-baaje-re.mp3" preload="metadata"></audio>
+<script>
+const audio = document.getElementById('audio');
+const play = document.getElementById('play');
+const wave = document.getElementById('wave');
+const curEl = document.getElementById('cur');
+const durEl = document.getElementById('dur');
+const ctx = wave.getContext('2d');
+let peaks = null, progress = 0, dragging = false;
+
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+
+function size() {
+  const r = wave.getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  wave.width = r.width * dpr; wave.height = r.height * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  draw();
+}
+
+function draw() {
+  const w = wave.clientWidth, h = wave.clientHeight;
+  ctx.clearRect(0, 0, w, h);
+  const n = 72, gap = 2, bw = (w - gap * (n - 1)) / n;
+  for (let i = 0; i < n; i++) {
+    const v = peaks ? peaks[Math.floor(i / n * peaks.length)] : 0.35;
+    const bh = Math.max(3, Math.pow(v, 0.75) * h * 0.92);
+    const x = i * (bw + gap), y = (h - bh) / 2;
+    const on = (i + 0.5) / n <= progress;
+    ctx.fillStyle = on ? '#ff9a1f' : 'rgba(255,246,230,0.20)';
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(x, y, bw, bh, bw / 2); else ctx.rect(x, y, bw, bh);
+    ctx.fill();
+  }
+}
+
+async function loadPeaks() {
+  try {
+    const buf = await (await fetch(audio.src)).arrayBuffer();
+    const ac = new (window.AudioContext || window.webkitAudioContext)();
+    const data = await ac.decodeAudioData(buf);
+    const ch = data.getChannelData(0), bins = 220, step = Math.floor(ch.length / bins);
+    const out = new Float32Array(bins);
+    let max = 0;
+    for (let i = 0; i < bins; i++) {
+      let p = 0;
+      for (let j = 0; j < step; j += 8) p = Math.max(p, Math.abs(ch[i * step + j] || 0));
+      out[i] = p; max = Math.max(max, p);
+    }
+    for (let i = 0; i < bins; i++) out[i] /= (max || 1);
+    peaks = out; draw();
+  } catch (e) { /* offline or blocked — keep placeholder bars */ }
+}
+
+audio.addEventListener('loadedmetadata', () => durEl.textContent = fmt(audio.duration));
+audio.addEventListener('timeupdate', () => {
+  if (!dragging) { progress = audio.duration ? audio.currentTime / audio.duration : 0; draw(); }
+  curEl.textContent = fmt(audio.currentTime);
+});
+audio.addEventListener('play', () => play.textContent = '❚❚');
+audio.addEventListener('pause', () => play.textContent = '▶');
+audio.addEventListener('ended', () => { play.textContent = '▶'; });
+
+play.onclick = () => audio.paused ? audio.play() : audio.pause();
+
+function seek(e) {
+  const r = wave.getBoundingClientRect();
+  const x = Math.min(Math.max((e.touches ? e.touches[0].clientX : e.clientX) - r.left, 0), r.width);
+  progress = x / r.width;
+  if (audio.duration) audio.currentTime = progress * audio.duration;
+  draw();
+}
+wave.addEventListener('pointerdown', e => { dragging = true; seek(e); });
+wave.addEventListener('pointermove', e => { if (dragging) seek(e); });
+addEventListener('pointerup', () => dragging = false);
+
+document.getElementById('wa').href =
+  'https://wa.me/?text=' + encodeURIComponent('Naya Bhojpuri dance song — ढोल बाजे रे 🔥 ' + location.href);
+
+document.getElementById('copy').onclick = async e => {
+  try { await navigator.clipboard.writeText(location.href); e.target.textContent = 'Copy ho gail!'; }
+  catch { e.target.textContent = location.href; }
+  setTimeout(() => e.target.textContent = 'Link copy', 1600);
+};
+document.getElementById('share').onclick = async () => {
+  if (navigator.share) await navigator.share({ title: 'ढोल बाजे रे', url: location.href });
+  else document.getElementById('copy').click();
+};
+
+addEventListener('resize', size);
+size();
+loadPeaks();
+</script>
+</body>
+</html>
