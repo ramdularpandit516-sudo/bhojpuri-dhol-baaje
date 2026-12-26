@@ -147,7 +147,7 @@
         <button class="play" id="play" aria-label="play">▶</button>
         <div class="grow">
           <canvas id="wave"></canvas>
-          <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+          <div class="times"><span id="cur">0:00</span><span id="dur">1:41</span></div>
         </div>
       </div>
       <div class="row">
@@ -240,7 +240,9 @@ async function loadPeaks() {
   } catch (e) { /* offline or blocked — keep placeholder bars */ }
 }
 
-audio.addEventListener('loadedmetadata', () => durEl.textContent = fmt(audio.duration));
+const setDur = () => { if (isFinite(audio.duration) && audio.duration > 0) durEl.textContent = fmt(audio.duration); };
+audio.addEventListener('loadedmetadata', setDur);
+audio.addEventListener('durationchange', setDur);
 audio.addEventListener('timeupdate', () => {
   if (!dragging) { progress = audio.duration ? audio.currentTime / audio.duration : 0; draw(); }
   curEl.textContent = fmt(audio.currentTime);
